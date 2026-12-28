@@ -20,8 +20,8 @@ import re
 # not so good for other texts: punctuation varies
 poem1 = open("stray_birds.txt", "r").read()
 #other texts
-poem2 = open("genesis.txt", "r").read()
-poem3 = open("frankenstein.txt", "r").read()
+#poem2 = open("genesis.txt", "r").read()
+#poem3 = open("frankenstein.txt", "r").read()
 
 # tidy characters 
 def setup(poems):
