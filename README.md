@@ -5,10 +5,10 @@ Richard  Feynmann
 
 This is an all purpose quote which does encapsulate most of my new learning, be it ngrams, markov chains or python
 
-I'm researching the evolution of language models. The articles and code here are:  
+I'm researching the evolution of language models. It turns out that markov chains are both important and useful. So I have done a definition piece, a poetry piece and a weather piece. Some introductory detail: 
 
 markov_define  
-A reasonably comprehensive definition of a Markov chain  
+A reasonably comprehensive definition of a Markov chain, including some fascinating history.  
 
 markov_poetic  
 markov_strayBirds.py  
