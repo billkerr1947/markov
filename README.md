@@ -10,8 +10,8 @@ I'm researching the evolution of language models. It turns out that markov chain
 [markov_define](https://github.com/billkerr1947/markov/blob/main/markov_define.ipynb)        
 A reasonably comprehensive definition of a Markov chain, including some fascinating history.  
 
-markov_poetic  
-markov_strayBirds.py  
+[markov_poetic](https://github.com/billkerr1947/markov/blob/main/markov_poetic.ipynb) 
+[markov_strayBirds.py]()  
 Markov chain generative poetry: Small Language Model. Using a ngram / markov model to generate poetic sentences from a long poem  
 
 markov_weather  
