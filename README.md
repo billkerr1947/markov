@@ -14,6 +14,6 @@ A reasonably comprehensive definition of a Markov chain, including some fascinat
 [markov_strayBirds.py](https://github.com/billkerr1947/markov/blob/main/markov_strayBirds.py)    
 Markov chain generative poetry: Small Language Model. Using a ngram / markov model to generate poetic sentences from a long poem  
 
-markov_weather  
+[markov_weather[(https://github.com/billkerr1947/markov/blob/main/markov_weather.ipynb)  
 Implementation of a simple weather markov model which illustrates transition matrix, stationary distribution and eigenvalues / eigenvectors
 
