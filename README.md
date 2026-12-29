@@ -7,7 +7,7 @@ This is an all purpose quote which does encapsulate most of my new learning, be 
 
 I'm researching the evolution of language models. It turns out that markov chains are both important and useful. So I have done a definition piece, a poetry piece and a weather piece. Some introductory detail: 
 
-[markov_define](markov/markov_define.ipynb)      
+[markov_define]([markov/markov_define.ipynb](https://github.com/billkerr1947/markov/blob/main/markov_define.ipynb)        
 A reasonably comprehensive definition of a Markov chain, including some fascinating history.  
 
 markov_poetic  
